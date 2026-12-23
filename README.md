@@ -1,10 +1,10 @@
 # Freiheit, Gleichheit, Überforderung
 
-**Öffentliche Beta-Ausgabe**, kuratiert von Prof. Dr. Markus Oermann.
+**Öffentliche Beta-Ausgabe, Version 0.2** (23. Dezember 2026), kuratiert von Prof. Dr. Markus Oermann.
 
 **[→ Jetzt online lesen](https://markusoermann.github.io/freiheit-gleichheit-ueberforderung/)**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24189042.svg)](https://doi.org/10.5281/zenodo.24189042)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557109.svg)](https://doi.org/10.5281/zenodo.25557109)
 
 
 ## Worum es geht
@@ -35,13 +35,14 @@ Das Buch ist vollständig online.
 - Kapitel 4: Schwindende Freiheitserfahrung in der digitalen Gesellschaft
 - Kapitel 5: Kontingenz und Kontrollillusion
 - Kapitel 6: Normvercodung und digitale Governance
-- Kapitel 7: Plattformmacht, Öffentlichkeit und neue Sichtbarkeitslogiken
-- Kapitel 8: Das überforderte Selbst
-- Kapitel 9: Regulative des Möglichen
-- Kapitel 10: Relational, eingebettet, verantwortlich
-- Kapitel 11: Institutionelle Antworten
-- Kapitel 12: Aufgeklärter Realismus als Haltung
-- Kapitel 13: Kein Ausweg, aber eine Haltung
+- Kapitel 7: Sprechen können und gehört werden
+- Kapitel 8: Wer macht die Regeln? Plattformmacht und ihre Grenzen
+- Kapitel 9: Das überforderte Selbst
+- Kapitel 10: Regulative des Möglichen
+- Kapitel 11: Relational, eingebettet, verantwortlich
+- Kapitel 12: Institutionelle Antworten
+- Kapitel 13: Aufgeklärter Realismus als Haltung
+- Epilog: Kurz nach sechs
 - Personenregister
 - Schlagwortregister
 
@@ -71,7 +72,7 @@ Dies ist eine Beta-Ausgabe. Hinweise, Fragen und Kritik gerne über
 
 Zitiervorschlag:
 
-> Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 1.0, Zenodo. https://doi.org/10.5281/zenodo.24189042
+> Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 0.2, Zenodo. https://doi.org/10.5281/zenodo.25557109
 
 Einen maschinenlesbaren Zitierhinweis enthält die Datei [`CITATION.cff`](CITATION.cff) (GitHub-Schaltfläche „Cite this repository").
 

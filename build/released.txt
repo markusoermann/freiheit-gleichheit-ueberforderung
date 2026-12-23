@@ -1,6 +1,6 @@
 # Freigegebene Kapitel (Public-Beta-Wellen).
 # Eine Kapitel-Key pro Zeile. Zeilen mit # werden ignoriert.
-# Keys: vorwort, einleitung, kap-01 ... kap-13
+# Keys: vorwort, einleitung, kap-01 ... kap-13, epilog
 # Neue Welle: Key(s) ergaenzen -> python3 build/split_manuscript.py -> quarto render -> push.
 
 # --- Welle 1 ---
@@ -41,3 +41,6 @@ kap-11
 # --- Welle 12 ---
 kap-12
 kap-13
+
+# --- Version 0.2 (neue Kapitelstruktur mit Epilog) ---
+epilog

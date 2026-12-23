@@ -7,6 +7,8 @@ authors:
     given-names: "Markus"
     affiliation: "Technische Hochschule Würzburg-Schweinfurt (THWS)"
     orcid: "https://orcid.org/0009-0008-3082-9609"
+version: "0.2"
+date-released: 2026-12-23
 url: "https://markusoermann.github.io/freiheit-gleichheit-ueberforderung/"
 repository-code: "https://github.com/markusoermann/freiheit-gleichheit-ueberforderung"
 keywords:
@@ -24,8 +26,8 @@ preferred-citation:
       affiliation: "Technische Hochschule Würzburg-Schweinfurt (THWS)"
       orcid: "https://orcid.org/0009-0008-3082-9609"
   year: 2026
-  version: "1.0"
+  version: "0.2"
   publisher:
     name: "Zenodo"
   url: "https://markusoermann.github.io/freiheit-gleichheit-ueberforderung/"
-  doi: "10.5281/zenodo.24189042"
+  doi: "10.5281/zenodo.25557109"

@@ -3,430 +3,415 @@
 ::: {.content-hidden when-format="epub"}
 ::: {.content-visible when-format="html"}
 ::: {.register-columns}
-Affordances, [86](kap-06.html)
+Affordances, [58](kap-06.html)
 
-Aufgeklärter Realismus, [181](kap-11.html), [182](kap-12.html), [186](kap-12.html), [187](kap-12.html), [188](kap-12.html), [190](kap-13.html)
+Allgemeine Erklärung der Menschenrechte (1948), [14](kap-01.html)
 
-Allgemeine Erklärung der Menschenrechte (1948), [18](kap-01.html)
+Anerkennung, drei Sphären der, [30](kap-03.html), [31](kap-03.html), [32](kap-03.html), [101](kap-11.html)
 
-Anerkennung, drei Sphären der, [42](kap-03.html), [43](kap-03.html)
+Anerkennung und Umverteilung, [32](kap-03.html), [33](kap-03.html)
 
-Anerkennung vs. Umverteilung, [44](kap-03.html), [46](kap-03.html)
+Anti-Obdachlosenarchitektur, [58](kap-06.html), [66](kap-06.html)
 
-Anti-Obdachlosenarchitektur, [85](kap-06.html)
+Aufgeklärter Realismus, [116](kap-13.html), [119](kap-13.html), [120](kap-13.html)
 
-Automaten-Konformität, [32](kap-02.html), [33](kap-02.html), [156](kap-10.html)
+Automaten-Konformität, [24](kap-02.html), [100](kap-11.html)
 
-Automation Bias, [75](kap-05.html)
+Automation Bias, [52](kap-05.html)
 
-Bedingungsloses Grundeinkommen, [149](kap-09.html)
+Barrierefreiheit (WCAG), [118](kap-13.html), [119](kap-13.html)
 
-Beschleunigung, soziale (Dreifachbeschleunigung), [34](kap-02.html), [56](kap-04.html), [57](kap-04.html), [127](kap-08.html)
+Befähigungen (Capability Approach), [102](kap-11.html)
 
-Bibliothekskarte, [162](kap-10.html)
+Beschleunigung, soziale, [25](kap-02.html), [40](kap-04.html), [41](kap-04.html), [44](kap-04.html), [45](kap-04.html), [85](kap-09.html)
 
-Bürgerrat, [177](kap-11.html), [181](kap-11.html)
+Bibliothekskarte, [103](kap-11.html)
 
-Capability Approach, [160](kap-10.html), [161](kap-10.html)
+Bürgerrat, [113](kap-12.html), [114](kap-12.html), [115](kap-12.html), [122](epilog.html)
 
-Code is Law, [86](kap-06.html), [91](kap-06.html)
+Code is Law, [59](kap-06.html)
 
-Cookie-Banner / informierte Einwilligung, [165](kap-10.html), [166](kap-10.html), [170](kap-11.html), [180](kap-11.html)
+Cookie-Banner und Einwilligung, [105](kap-11.html), [108](kap-12.html), [109](kap-12.html), [115](kap-12.html)
 
-Data Colonialism, [105](kap-07.html)
+Datenkolonialismus, [75](kap-08.html)
 
-Differenzprinzip, [174](kap-11.html)
+Digital Markets Act (DMA), [79](kap-08.html)
 
-Digital Markets Act (DMA), [116](kap-07.html), [117](kap-07.html)
+Digital Services Act (DSA), [77](kap-08.html), [78](kap-08.html), [79](kap-08.html), [80](kap-08.html)
 
-Digital Services Act (DSA), [116](kap-07.html)
+Diskurs by Design, [106](kap-11.html)
 
-Diskursethik, [147](kap-09.html), [157](kap-10.html)
+Diskursethik, [94](kap-10.html), [95](kap-10.html)
 
-Diskurs by Design, [167](kap-10.html)
+Dividuum, [51](kap-05.html)
 
-Dividuum, [73](kap-05.html)
+DSGVO, [50](kap-05.html), [66](kap-06.html), [96](kap-10.html), [105](kap-11.html), [109](kap-12.html), [115](kap-12.html)
 
-DSGVO, [151](kap-09.html), [171](kap-11.html), [180](kap-11.html)
+Echokammer und Filterblase, [71](kap-07.html), [72](kap-07.html)
 
-Echokammer / Filterblase, [108](kap-07.html), [109](kap-07.html)
+ELIZA-Effekt, [88](kap-09.html)
 
-ELIZA-Effekt, [134](kap-08.html)
+Epistemische Ungerechtigkeit, [80](kap-08.html)
 
-Epistemische Ungerechtigkeit, [118](kap-07.html)
+Erbschaft und Vermögensungleichheit, [35](kap-03.html), [36](kap-03.html), [106](kap-11.html), [112](kap-12.html), [115](kap-12.html)
 
-Erbschaft / Vermögensungleichheit, [49](kap-03.html), [50](kap-03.html), [175](kap-11.html), [176](kap-11.html), [179](kap-11.html), [180](kap-11.html)
+Erschöpfung als Systemzustand, [81](kap-08.html), [82](kap-09.html), [84](kap-09.html), [85](kap-09.html), [88](kap-09.html), [89](kap-09.html)
 
-Erschöpfung als Systemzustand, [123](kap-08.html), [136](kap-08.html), [140](kap-08.html)
+FOMO, [22](kap-02.html)
 
-EU AI Act (KI-Verordnung), [94](kap-06.html), [95](kap-06.html), [96](kap-06.html), [116](kap-07.html), [118](kap-07.html), [172](kap-11.html), [180](kap-11.html)
+Freiheit, negative und positive, [10](kap-01.html), [11](kap-01.html), [23](kap-02.html), [71](kap-07.html), [100](kap-11.html)
 
-FICO-Score, [72](kap-05.html), [79](kap-05.html)
+Freiheit, relationale und eingebettete, [100](kap-11.html), [105](kap-11.html), [106](kap-11.html)
 
-Flüchtige Moderne (Liquid Modernity), [27](kap-02.html)
+Freiheitsparadox, [27](kap-02.html)
 
-FOMO, [29](kap-02.html)
+Gender Pay Gap, [34](kap-03.html)
 
-Free Energy Principle / Active Inference, [137](kap-08.html), [138](kap-08.html), [139](kap-08.html)
+Gesellschaftsvertrag, [8](kap-01.html), [9](kap-01.html)
 
-Freiheit, negative und positive, [14](kap-01.html), [15](kap-01.html), [31](kap-02.html), [108](kap-07.html)
+Grundeinkommen, bedingungsloses, [95](kap-10.html)
 
-Freiheit, relationale und eingebettete, [163](kap-10.html), [165](kap-10.html), [166](kap-10.html), [168](kap-10.html), [169](kap-10.html)
+Guided Cooking, [60](kap-06.html), [61](kap-06.html)
 
-Freiheitsparadox, [24](kap-02.html), [38](kap-02.html)
+Haiti (Saint-Domingue), [15](kap-01.html)
 
-Gender Pay Gap, [48](kap-03.html)
+Human-Aided AI, [43](kap-04.html)
 
-Gesellschaftsvertrag, [10](kap-01.html), [11](kap-01.html), [13](kap-01.html)
+Infinite Scroll, [61](kap-06.html)
 
-Guided Cooking / Thermomix-Beispiel, [85](kap-06.html), [88](kap-06.html), [89](kap-06.html)
+Kategorischer Imperativ, [9](kap-01.html)
 
-Human-Aided AI, [61](kap-04.html)
+KI-Verordnung (AI Act), [53](kap-05.html), [64](kap-06.html), [79](kap-08.html), [109](kap-12.html), [115](kap-12.html)
 
-Infinite Scroll / Doom Scrolling, [90](kap-06.html)
+Klimapolitik und CO₂-Preis, [110](kap-12.html), [111](kap-12.html), [113](kap-12.html), [115](kap-12.html)
 
-Information (Bateson-Definition), [69](kap-05.html)
+Kolonialismus und Freiheitsgeschichte, [13](kap-01.html), [14](kap-01.html), [15](kap-01.html), [16](kap-01.html), [75](kap-08.html), [90](kap-10.html), [117](kap-13.html), [122](epilog.html)
 
-Interface-Generationen, [112](kap-07.html), [113](kap-07.html)
+Konstellatives Verrichten und situatives Handeln, [26](kap-02.html), [41](kap-04.html), [42](kap-04.html)
 
-Kategorischer Imperativ, [12](kap-01.html)
+Kontextuelle Integrität, [69](kap-07.html), [70](kap-07.html)
 
-Klimapolitik / CO2-Bepreisung, [173](kap-11.html), [174](kap-11.html), [177](kap-11.html), [180](kap-11.html), [181](kap-11.html)
+Kybernetik, [48](kap-05.html), [49](kap-05.html)
 
-Kolonialismus und Freiheitsgeschichte, [21](kap-01.html), [105](kap-07.html), [106](kap-07.html)
+Leistungsgesellschaft, [83](kap-09.html), [84](kap-09.html), [87](kap-09.html)
 
-Konstellatives Verrichten / situatives Handeln, [35](kap-02.html), [36](kap-02.html), [58](kap-04.html), [60](kap-04.html), [89](kap-06.html), [130](kap-08.html)
+Marmeladenstudie, [19](kap-02.html), [20](kap-02.html)
 
-Kontextuelle Integrität, [103](kap-07.html)
+\#MeToo, [32](kap-03.html), [33](kap-03.html)
 
-Kontrollillusion / Kontrollüberschuss, [68](kap-05.html), [79](kap-05.html), [82](kap-05.html)
+Myanmar (Facebook und Rohingya), [76](kap-08.html)
 
-Kybernetik, [69](kap-05.html), [70](kap-05.html)
+Naturrecht, [7](kap-01.html), [8](kap-01.html), [9](kap-01.html), [16](kap-01.html), [117](kap-13.html)
 
-Leistungsgesellschaft / Müdigkeitsgesellschaft, [125](kap-08.html), [126](kap-08.html), [127](kap-08.html)
+Normvercodung, [58](kap-06.html), [63](kap-06.html), [64](kap-06.html), [65](kap-06.html), [66](kap-06.html)
 
-#MeToo, [45](kap-03.html), [47](kap-03.html), [48](kap-03.html)
+Normvercodung zweiter Ordnung, [65](kap-06.html)
 
-Myanmar (Facebook und Rohingya), [113](kap-07.html)
+Öffentlichkeit, Strukturwandel der, [68](kap-07.html)
 
-Naturrecht, [9](kap-01.html), [10](kap-01.html), [12](kap-01.html), [13](kap-01.html), [17](kap-01.html), [20](kap-01.html)
+Oversight Board (Meta), [78](kap-08.html)
 
-Normvercodung, [85](kap-06.html), [88](kap-06.html), [90](kap-06.html), [92](kap-06.html), [93](kap-06.html), [94](kap-06.html), [95](kap-06.html), [96](kap-06.html), [98](kap-06.html)
+Prediction Gap, [51](kap-05.html)
 
-Normvercodung zweiter Ordnung, [95](kap-06.html)
+Predictive Hiring, [51](kap-05.html), [63](kap-06.html)
 
-Oversight Board (Meta), [116](kap-07.html)
+Predictive Policing, [52](kap-05.html)
 
-Paradox of Choice / Marmeladenstudie, [24](kap-02.html), [25](kap-02.html), [26](kap-02.html)
+Privacy by Design, [105](kap-11.html)
 
-Predictive Hiring, [74](kap-05.html)
+Prometheisches Gefälle, [104](kap-11.html)
 
-Predictive Policing, [76](kap-05.html)
+Rasender Stillstand, [25](kap-02.html)
 
-Prediction Gap, [73](kap-05.html), [74](kap-05.html), [75](kap-05.html)
+Rebound-Effekt, [41](kap-04.html)
 
-Privacy by Design, [166](kap-10.html), [170](kap-11.html)
+Regulative Ideen (Kant), [92](kap-10.html), [93](kap-10.html), [97](kap-10.html)
 
-Quantified Self / Self-Tracking, [68](kap-05.html), [77](kap-05.html)
+Resonanz, [26](kap-02.html), [44](kap-04.html), [46](kap-04.html), [113](kap-12.html)
 
-Rasender Stillstand, [34](kap-02.html)
+Reverse Centaur, [85](kap-09.html)
 
-Rebound-Effekt, [58](kap-04.html)
+Robinson-Mythos, [99](kap-11.html), [104](kap-11.html), [106](kap-11.html)
 
-Refeudalisierung der Öffentlichkeit, [101](kap-07.html), [113](kap-07.html)
+Schadenprinzip, [12](kap-01.html), [13](kap-01.html)
 
-Regulative Ideen (Kant), [144](kap-09.html), [145](kap-09.html), [148](kap-09.html), [152](kap-09.html), [153](kap-09.html), [185](kap-12.html), [186](kap-12.html)
+Schleier des Nichtwissens, [93](kap-10.html), [94](kap-10.html), [98](kap-10.html)
 
-Resonanz, [36](kap-02.html), [62](kap-04.html), [63](kap-04.html), [64](kap-04.html), [66](kap-04.html), [139](kap-08.html)
+Schweigespirale, [72](kap-07.html)
 
-Reverse Centaur, [129](kap-08.html), [130](kap-08.html)
+Scoring (FICO, SCHUFA), [50](kap-05.html)
 
-Robinson-Mythos, [155](kap-10.html)
+Selbstvermessung (Quantified Self), [47](kap-05.html), [85](kap-09.html)
 
-Schadenprinzip, [16](kap-01.html), [17](kap-01.html), [21](kap-01.html), [22](kap-01.html)
+Sklaverei, [13](kap-01.html), [15](kap-01.html), [16](kap-01.html), [29](kap-03.html), [36](kap-03.html), [91](kap-10.html), [95](kap-10.html), [99](kap-11.html), [117](kap-13.html), [121](epilog.html)
 
-Schleier des Nichtwissens, [146](kap-09.html), [147](kap-09.html)
+Soziales Konstrukt, Freiheit als, [10](kap-01.html), [116](kap-13.html), [120](kap-13.html)
 
-Schweigespirale, [109](kap-07.html), [110](kap-07.html)
+Thin Task Jobs, [87](kap-09.html)
 
-Soziales Konstrukt, Freiheit als, [13](kap-01.html), [182](kap-12.html), [183](kap-12.html)
+TikTok, [24](kap-02.html), [77](kap-08.html), [79](kap-08.html)
 
-Thin Task Jobs, [131](kap-08.html)
+Überwachungskapitalismus, [62](kap-06.html)
 
-TikTok, [112](kap-07.html), [114](kap-07.html), [117](kap-07.html), [120](kap-07.html)
+Unverfügbarkeit, [44](kap-04.html)
 
-Utopie, abstrakte vs. konkrete, [142](kap-09.html), [143](kap-09.html), [147](kap-09.html)
+Utopie, abstrakte und konkrete, [91](kap-10.html), [92](kap-10.html)
 
-Verantwortung, individuelle vs. strukturelle, [136](kap-08.html), [170](kap-11.html), [179](kap-11.html)
+Verantwortungslücke, [52](kap-05.html)
 
-Vergessenwerden, Recht auf (Art. 17 DSGVO), [151](kap-09.html), [152](kap-09.html)
+Vergessenwerden, Recht auf, [90](kap-10.html), [96](kap-10.html)
 
-WCAG, [186](kap-12.html)
-
-Wikipedia, [186](kap-12.html)
-
-Überwachungskapitalismus, [91](kap-06.html), [104](kap-07.html), [112](kap-07.html)
-
-Öffentlichkeit, Strukturwandel der, [101](kap-07.html), [102](kap-07.html)
+Wikipedia, [67](kap-07.html), [118](kap-13.html)
 :::
 :::
 :::
 
 ::: {.content-visible when-format="epub"}
 ::: {.register-columns}
-Affordances, 86
+Affordances, 58
 
-Aufgeklärter Realismus, 181, 182, 186, 187, 188, 190
+Allgemeine Erklärung der Menschenrechte (1948), 14
 
-Allgemeine Erklärung der Menschenrechte (1948), 18
+Anerkennung, drei Sphären der, 30, 31, 32, 101
 
-Anerkennung, drei Sphären der, 42, 43
+Anerkennung und Umverteilung, 32, 33
 
-Anerkennung vs. Umverteilung, 44, 46
+Anti-Obdachlosenarchitektur, 58, 66
 
-Anti-Obdachlosenarchitektur, 85
+Aufgeklärter Realismus, 116, 119, 120
 
-Automaten-Konformität, 32, 33, 156
+Automaten-Konformität, 24, 100
 
-Automation Bias, 75
+Automation Bias, 52
 
-Bedingungsloses Grundeinkommen, 149
+Barrierefreiheit (WCAG), 118, 119
 
-Beschleunigung, soziale (Dreifachbeschleunigung), 34, 56, 57, 127
+Befähigungen (Capability Approach), 102
 
-Bibliothekskarte, 162
+Beschleunigung, soziale, 25, 40, 41, 44, 45, 85
 
-Bürgerrat, 177, 181
+Bibliothekskarte, 103
 
-Capability Approach, 160, 161
+Bürgerrat, 113, 114, 115, 122
 
-Code is Law, 86, 91
+Code is Law, 59
 
-Cookie-Banner / informierte Einwilligung, 165, 166, 170, 180
+Cookie-Banner und Einwilligung, 105, 108, 109, 115
 
-Data Colonialism, 105
+Datenkolonialismus, 75
 
-Differenzprinzip, 174
+Digital Markets Act (DMA), 79
 
-Digital Markets Act (DMA), 116, 117
+Digital Services Act (DSA), 77, 78, 79, 80
 
-Digital Services Act (DSA), 116
+Diskurs by Design, 106
 
-Diskursethik, 147, 157
+Diskursethik, 94, 95
 
-Diskurs by Design, 167
+Dividuum, 51
 
-Dividuum, 73
+DSGVO, 50, 66, 96, 105, 109, 115
 
-DSGVO, 151, 171, 180
+Echokammer und Filterblase, 71, 72
 
-Echokammer / Filterblase, 108, 109
+ELIZA-Effekt, 88
 
-ELIZA-Effekt, 134
+Epistemische Ungerechtigkeit, 80
 
-Epistemische Ungerechtigkeit, 118
+Erbschaft und Vermögensungleichheit, 35, 36, 106, 112, 115
 
-Erbschaft / Vermögensungleichheit, 49, 50, 175, 176, 179, 180
+Erschöpfung als Systemzustand, 81, 82, 84, 85, 88, 89
 
-Erschöpfung als Systemzustand, 123, 136, 140
+FOMO, 22
 
-EU AI Act (KI-Verordnung), 94, 95, 96, 116, 118, 172, 180
+Freiheit, negative und positive, 10, 11, 23, 71, 100
 
-FICO-Score, 72, 79
+Freiheit, relationale und eingebettete, 100, 105, 106
 
-Flüchtige Moderne (Liquid Modernity), 27
+Freiheitsparadox, 27
 
-FOMO, 29
+Gender Pay Gap, 34
 
-Free Energy Principle / Active Inference, 137, 138, 139
+Gesellschaftsvertrag, 8, 9
 
-Freiheit, negative und positive, 14, 15, 31, 108
+Grundeinkommen, bedingungsloses, 95
 
-Freiheit, relationale und eingebettete, 163, 165, 166, 168, 169
+Guided Cooking, 60, 61
 
-Freiheitsparadox, 24, 38
+Haiti (Saint-Domingue), 15
 
-Gender Pay Gap, 48
+Human-Aided AI, 43
 
-Gesellschaftsvertrag, 10, 11, 13
+Infinite Scroll, 61
 
-Guided Cooking / Thermomix-Beispiel, 85, 88, 89
+Kategorischer Imperativ, 9
 
-Human-Aided AI, 61
+KI-Verordnung (AI Act), 53, 64, 79, 109, 115
 
-Infinite Scroll / Doom Scrolling, 90
+Klimapolitik und CO₂-Preis, 110, 111, 113, 115
 
-Information (Bateson-Definition), 69
+Kolonialismus und Freiheitsgeschichte, 13, 14, 15, 16, 75, 90, 117, 122
 
-Interface-Generationen, 112, 113
+Konstellatives Verrichten und situatives Handeln, 26, 41, 42
 
-Kategorischer Imperativ, 12
+Kontextuelle Integrität, 69, 70
 
-Klimapolitik / CO2-Bepreisung, 173, 174, 177, 180, 181
+Kybernetik, 48, 49
 
-Kolonialismus und Freiheitsgeschichte, 21, 105, 106
+Leistungsgesellschaft, 83, 84, 87
 
-Konstellatives Verrichten / situatives Handeln, 35, 36, 58, 60, 89, 130
+Marmeladenstudie, 19, 20
 
-Kontextuelle Integrität, 103
+\#MeToo, 32, 33
 
-Kontrollillusion / Kontrollüberschuss, 68, 79, 82
+Myanmar (Facebook und Rohingya), 76
 
-Kybernetik, 69, 70
+Naturrecht, 7, 8, 9, 16, 117
 
-Leistungsgesellschaft / Müdigkeitsgesellschaft, 125, 126, 127
+Normvercodung, 58, 63, 64, 65, 66
 
-#MeToo, 45, 47, 48
+Normvercodung zweiter Ordnung, 65
 
-Myanmar (Facebook und Rohingya), 113
+Öffentlichkeit, Strukturwandel der, 68
 
-Naturrecht, 9, 10, 12, 13, 17, 20
+Oversight Board (Meta), 78
 
-Normvercodung, 85, 88, 90, 92, 93, 94, 95, 96, 98
+Prediction Gap, 51
 
-Normvercodung zweiter Ordnung, 95
+Predictive Hiring, 51, 63
 
-Oversight Board (Meta), 116
+Predictive Policing, 52
 
-Paradox of Choice / Marmeladenstudie, 24, 25, 26
+Privacy by Design, 105
 
-Predictive Hiring, 74
+Prometheisches Gefälle, 104
 
-Predictive Policing, 76
+Rasender Stillstand, 25
 
-Prediction Gap, 73, 74, 75
+Rebound-Effekt, 41
 
-Privacy by Design, 166, 170
+Regulative Ideen (Kant), 92, 93, 97
 
-Quantified Self / Self-Tracking, 68, 77
+Resonanz, 26, 44, 46, 113
 
-Rasender Stillstand, 34
+Reverse Centaur, 85
 
-Rebound-Effekt, 58
+Robinson-Mythos, 99, 104, 106
 
-Refeudalisierung der Öffentlichkeit, 101, 113
+Schadenprinzip, 12, 13
 
-Regulative Ideen (Kant), 144, 145, 148, 152, 153, 185, 186
+Schleier des Nichtwissens, 93, 94, 98
 
-Resonanz, 36, 62, 63, 64, 66, 139
+Schweigespirale, 72
 
-Reverse Centaur, 129, 130
+Scoring (FICO, SCHUFA), 50
 
-Robinson-Mythos, 155
+Selbstvermessung (Quantified Self), 47, 85
 
-Schadenprinzip, 16, 17, 21, 22
+Sklaverei, 13, 15, 16, 29, 36, 91, 95, 99, 117, 121
 
-Schleier des Nichtwissens, 146, 147
+Soziales Konstrukt, Freiheit als, 10, 116, 120
 
-Schweigespirale, 109, 110
+Thin Task Jobs, 87
 
-Soziales Konstrukt, Freiheit als, 13, 182, 183
+TikTok, 24, 77, 79
 
-Thin Task Jobs, 131
+Überwachungskapitalismus, 62
 
-TikTok, 112, 114, 117, 120
+Unverfügbarkeit, 44
 
-Utopie, abstrakte vs. konkrete, 142, 143, 147
+Utopie, abstrakte und konkrete, 91, 92
 
-Verantwortung, individuelle vs. strukturelle, 136, 170, 179
+Verantwortungslücke, 52
 
-Vergessenwerden, Recht auf (Art. 17 DSGVO), 151, 152
+Vergessenwerden, Recht auf, 90, 96
 
-WCAG, 186
-
-Wikipedia, 186
-
-Überwachungskapitalismus, 91, 104, 112
-
-Öffentlichkeit, Strukturwandel der, 101, 102
+Wikipedia, 67, 118
 :::
 :::
 
 ```{=typst}
 #columns(2, gutter: 1.8em)[
 #set par(justify: false, leading: 0.65em)
-#block(breakable: false, below: 0.6em)[Affordances, 86]
-#block(breakable: false, below: 0.6em)[Aufgeklärter Realismus, 181, 182, 186, 187, 188, 190]
-#block(breakable: false, below: 0.6em)[Allgemeine Erklärung der Menschenrechte (1948), 18]
-#block(breakable: false, below: 0.6em)[Anerkennung, drei Sphären der, 42, 43]
-#block(breakable: false, below: 0.6em)[Anerkennung vs. Umverteilung, 44, 46]
-#block(breakable: false, below: 0.6em)[Anti-Obdachlosenarchitektur, 85]
-#block(breakable: false, below: 0.6em)[Automaten-Konformität, 32, 33, 156]
-#block(breakable: false, below: 0.6em)[Automation Bias, 75]
-#block(breakable: false, below: 0.6em)[Bedingungsloses Grundeinkommen, 149]
-#block(breakable: false, below: 0.6em)[Beschleunigung, soziale (Dreifachbeschleunigung), 34, 56, 57, 127]
-#block(breakable: false, below: 0.6em)[Bibliothekskarte, 162]
-#block(breakable: false, below: 0.6em)[Bürgerrat, 177, 181]
-#block(breakable: false, below: 0.6em)[Capability Approach, 160, 161]
-#block(breakable: false, below: 0.6em)[Code is Law, 86, 91]
-#block(breakable: false, below: 0.6em)[Cookie-Banner / informierte Einwilligung, 165, 166, 170, 180]
-#block(breakable: false, below: 0.6em)[Data Colonialism, 105]
-#block(breakable: false, below: 0.6em)[Differenzprinzip, 174]
-#block(breakable: false, below: 0.6em)[Digital Markets Act (DMA), 116, 117]
-#block(breakable: false, below: 0.6em)[Digital Services Act (DSA), 116]
-#block(breakable: false, below: 0.6em)[Diskursethik, 147, 157]
-#block(breakable: false, below: 0.6em)[Diskurs by Design, 167]
-#block(breakable: false, below: 0.6em)[Dividuum, 73]
-#block(breakable: false, below: 0.6em)[DSGVO, 151, 171, 180]
-#block(breakable: false, below: 0.6em)[Echokammer / Filterblase, 108, 109]
-#block(breakable: false, below: 0.6em)[ELIZA-Effekt, 134]
-#block(breakable: false, below: 0.6em)[Epistemische Ungerechtigkeit, 118]
-#block(breakable: false, below: 0.6em)[Erbschaft / Vermögensungleichheit, 49, 50, 175, 176, 179, 180]
-#block(breakable: false, below: 0.6em)[Erschöpfung als Systemzustand, 123, 136, 140]
-#block(breakable: false, below: 0.6em)[EU AI Act (KI-Verordnung), 94, 95, 96, 116, 118, 172, 180]
-#block(breakable: false, below: 0.6em)[FICO-Score, 72, 79]
-#block(breakable: false, below: 0.6em)[Flüchtige Moderne (Liquid Modernity), 27]
-#block(breakable: false, below: 0.6em)[FOMO, 29]
-#block(breakable: false, below: 0.6em)[Free Energy Principle / Active Inference, 137, 138, 139]
-#block(breakable: false, below: 0.6em)[Freiheit, negative und positive, 14, 15, 31, 108]
-#block(breakable: false, below: 0.6em)[Freiheit, relationale und eingebettete, 163, 165, 166, 168, 169]
-#block(breakable: false, below: 0.6em)[Freiheitsparadox, 24, 38]
-#block(breakable: false, below: 0.6em)[Gender Pay Gap, 48]
-#block(breakable: false, below: 0.6em)[Gesellschaftsvertrag, 10, 11, 13]
-#block(breakable: false, below: 0.6em)[Guided Cooking / Thermomix-Beispiel, 85, 88, 89]
-#block(breakable: false, below: 0.6em)[Human-Aided AI, 61]
-#block(breakable: false, below: 0.6em)[Infinite Scroll / Doom Scrolling, 90]
-#block(breakable: false, below: 0.6em)[Information (Bateson-Definition), 69]
-#block(breakable: false, below: 0.6em)[Interface-Generationen, 112, 113]
-#block(breakable: false, below: 0.6em)[Kategorischer Imperativ, 12]
-#block(breakable: false, below: 0.6em)[Klimapolitik / CO2-Bepreisung, 173, 174, 177, 180, 181]
-#block(breakable: false, below: 0.6em)[Kolonialismus und Freiheitsgeschichte, 21, 105, 106]
-#block(breakable: false, below: 0.6em)[Konstellatives Verrichten / situatives Handeln, 35, 36, 58, 60, 89, 130]
-#block(breakable: false, below: 0.6em)[Kontextuelle Integrität, 103]
-#block(breakable: false, below: 0.6em)[Kontrollillusion / Kontrollüberschuss, 68, 79, 82]
-#block(breakable: false, below: 0.6em)[Kybernetik, 69, 70]
-#block(breakable: false, below: 0.6em)[Leistungsgesellschaft / Müdigkeitsgesellschaft, 125, 126, 127]
-#block(breakable: false, below: 0.6em)[\#MeToo, 45, 47, 48]
-#block(breakable: false, below: 0.6em)[Myanmar (Facebook und Rohingya), 113]
-#block(breakable: false, below: 0.6em)[Naturrecht, 9, 10, 12, 13, 17, 20]
-#block(breakable: false, below: 0.6em)[Normvercodung, 85, 88, 90, 92, 93, 94, 95, 96, 98]
-#block(breakable: false, below: 0.6em)[Normvercodung zweiter Ordnung, 95]
-#block(breakable: false, below: 0.6em)[Oversight Board (Meta), 116]
-#block(breakable: false, below: 0.6em)[Paradox of Choice / Marmeladenstudie, 24, 25, 26]
-#block(breakable: false, below: 0.6em)[Predictive Hiring, 74]
-#block(breakable: false, below: 0.6em)[Predictive Policing, 76]
-#block(breakable: false, below: 0.6em)[Prediction Gap, 73, 74, 75]
-#block(breakable: false, below: 0.6em)[Privacy by Design, 166, 170]
-#block(breakable: false, below: 0.6em)[Quantified Self / Self-Tracking, 68, 77]
-#block(breakable: false, below: 0.6em)[Rasender Stillstand, 34]
-#block(breakable: false, below: 0.6em)[Rebound-Effekt, 58]
-#block(breakable: false, below: 0.6em)[Refeudalisierung der Öffentlichkeit, 101, 113]
-#block(breakable: false, below: 0.6em)[Regulative Ideen (Kant), 144, 145, 148, 152, 153, 185, 186]
-#block(breakable: false, below: 0.6em)[Resonanz, 36, 62, 63, 64, 66, 139]
-#block(breakable: false, below: 0.6em)[Reverse Centaur, 129, 130]
-#block(breakable: false, below: 0.6em)[Robinson-Mythos, 155]
-#block(breakable: false, below: 0.6em)[Schadenprinzip, 16, 17, 21, 22]
-#block(breakable: false, below: 0.6em)[Schleier des Nichtwissens, 146, 147]
-#block(breakable: false, below: 0.6em)[Schweigespirale, 109, 110]
-#block(breakable: false, below: 0.6em)[Soziales Konstrukt, Freiheit als, 13, 182, 183]
-#block(breakable: false, below: 0.6em)[Thin Task Jobs, 131]
-#block(breakable: false, below: 0.6em)[TikTok, 112, 114, 117, 120]
-#block(breakable: false, below: 0.6em)[Utopie, abstrakte vs. konkrete, 142, 143, 147]
-#block(breakable: false, below: 0.6em)[Verantwortung, individuelle vs. strukturelle, 136, 170, 179]
-#block(breakable: false, below: 0.6em)[Vergessenwerden, Recht auf (Art. 17 DSGVO), 151, 152]
-#block(breakable: false, below: 0.6em)[WCAG, 186]
-#block(breakable: false, below: 0.6em)[Wikipedia, 186]
-#block(breakable: false, below: 0.6em)[Überwachungskapitalismus, 91, 104, 112]
-#block(breakable: false, below: 0.6em)[Öffentlichkeit, Strukturwandel der, 101, 102]
+#block(breakable: false, below: 0.6em)[Affordances, 58]
+#block(breakable: false, below: 0.6em)[Allgemeine Erklärung der Menschenrechte (1948), 14]
+#block(breakable: false, below: 0.6em)[Anerkennung, drei Sphären der, 30, 31, 32, 101]
+#block(breakable: false, below: 0.6em)[Anerkennung und Umverteilung, 32, 33]
+#block(breakable: false, below: 0.6em)[Anti-Obdachlosenarchitektur, 58, 66]
+#block(breakable: false, below: 0.6em)[Aufgeklärter Realismus, 116, 119, 120]
+#block(breakable: false, below: 0.6em)[Automaten-Konformität, 24, 100]
+#block(breakable: false, below: 0.6em)[Automation Bias, 52]
+#block(breakable: false, below: 0.6em)[Barrierefreiheit (WCAG), 118, 119]
+#block(breakable: false, below: 0.6em)[Befähigungen (Capability Approach), 102]
+#block(breakable: false, below: 0.6em)[Beschleunigung, soziale, 25, 40, 41, 44, 45, 85]
+#block(breakable: false, below: 0.6em)[Bibliothekskarte, 103]
+#block(breakable: false, below: 0.6em)[Bürgerrat, 113, 114, 115, 122]
+#block(breakable: false, below: 0.6em)[Code is Law, 59]
+#block(breakable: false, below: 0.6em)[Cookie-Banner und Einwilligung, 105, 108, 109, 115]
+#block(breakable: false, below: 0.6em)[Datenkolonialismus, 75]
+#block(breakable: false, below: 0.6em)[Digital Markets Act (DMA), 79]
+#block(breakable: false, below: 0.6em)[Digital Services Act (DSA), 77, 78, 79, 80]
+#block(breakable: false, below: 0.6em)[Diskurs by Design, 106]
+#block(breakable: false, below: 0.6em)[Diskursethik, 94, 95]
+#block(breakable: false, below: 0.6em)[Dividuum, 51]
+#block(breakable: false, below: 0.6em)[DSGVO, 50, 66, 96, 105, 109, 115]
+#block(breakable: false, below: 0.6em)[Echokammer und Filterblase, 71, 72]
+#block(breakable: false, below: 0.6em)[ELIZA-Effekt, 88]
+#block(breakable: false, below: 0.6em)[Epistemische Ungerechtigkeit, 80]
+#block(breakable: false, below: 0.6em)[Erbschaft und Vermögensungleichheit, 35, 36, 106, 112, 115]
+#block(breakable: false, below: 0.6em)[Erschöpfung als Systemzustand, 81, 82, 84, 85, 88, 89]
+#block(breakable: false, below: 0.6em)[FOMO, 22]
+#block(breakable: false, below: 0.6em)[Freiheit, negative und positive, 10, 11, 23, 71, 100]
+#block(breakable: false, below: 0.6em)[Freiheit, relationale und eingebettete, 100, 105, 106]
+#block(breakable: false, below: 0.6em)[Freiheitsparadox, 27]
+#block(breakable: false, below: 0.6em)[Gender Pay Gap, 34]
+#block(breakable: false, below: 0.6em)[Gesellschaftsvertrag, 8, 9]
+#block(breakable: false, below: 0.6em)[Grundeinkommen, bedingungsloses, 95]
+#block(breakable: false, below: 0.6em)[Guided Cooking, 60, 61]
+#block(breakable: false, below: 0.6em)[Haiti (Saint-Domingue), 15]
+#block(breakable: false, below: 0.6em)[Human-Aided AI, 43]
+#block(breakable: false, below: 0.6em)[Infinite Scroll, 61]
+#block(breakable: false, below: 0.6em)[Kategorischer Imperativ, 9]
+#block(breakable: false, below: 0.6em)[KI-Verordnung (AI Act), 53, 64, 79, 109, 115]
+#block(breakable: false, below: 0.6em)[Klimapolitik und CO₂-Preis, 110, 111, 113, 115]
+#block(breakable: false, below: 0.6em)[Kolonialismus und Freiheitsgeschichte, 13, 14, 15, 16, 75, 90, 117, 122]
+#block(breakable: false, below: 0.6em)[Konstellatives Verrichten und situatives Handeln, 26, 41, 42]
+#block(breakable: false, below: 0.6em)[Kontextuelle Integrität, 69, 70]
+#block(breakable: false, below: 0.6em)[Kybernetik, 48, 49]
+#block(breakable: false, below: 0.6em)[Leistungsgesellschaft, 83, 84, 87]
+#block(breakable: false, below: 0.6em)[Marmeladenstudie, 19, 20]
+#block(breakable: false, below: 0.6em)[\#MeToo, 32, 33]
+#block(breakable: false, below: 0.6em)[Myanmar (Facebook und Rohingya), 76]
+#block(breakable: false, below: 0.6em)[Naturrecht, 7, 8, 9, 16, 117]
+#block(breakable: false, below: 0.6em)[Normvercodung, 58, 63, 64, 65, 66]
+#block(breakable: false, below: 0.6em)[Normvercodung zweiter Ordnung, 65]
+#block(breakable: false, below: 0.6em)[Öffentlichkeit, Strukturwandel der, 68]
+#block(breakable: false, below: 0.6em)[Oversight Board (Meta), 78]
+#block(breakable: false, below: 0.6em)[Prediction Gap, 51]
+#block(breakable: false, below: 0.6em)[Predictive Hiring, 51, 63]
+#block(breakable: false, below: 0.6em)[Predictive Policing, 52]
+#block(breakable: false, below: 0.6em)[Privacy by Design, 105]
+#block(breakable: false, below: 0.6em)[Prometheisches Gefälle, 104]
+#block(breakable: false, below: 0.6em)[Rasender Stillstand, 25]
+#block(breakable: false, below: 0.6em)[Rebound-Effekt, 41]
+#block(breakable: false, below: 0.6em)[Regulative Ideen (Kant), 92, 93, 97]
+#block(breakable: false, below: 0.6em)[Resonanz, 26, 44, 46, 113]
+#block(breakable: false, below: 0.6em)[Reverse Centaur, 85]
+#block(breakable: false, below: 0.6em)[Robinson-Mythos, 99, 104, 106]
+#block(breakable: false, below: 0.6em)[Schadenprinzip, 12, 13]
+#block(breakable: false, below: 0.6em)[Schleier des Nichtwissens, 93, 94, 98]
+#block(breakable: false, below: 0.6em)[Schweigespirale, 72]
+#block(breakable: false, below: 0.6em)[Scoring (FICO, SCHUFA), 50]
+#block(breakable: false, below: 0.6em)[Selbstvermessung (Quantified Self), 47, 85]
+#block(breakable: false, below: 0.6em)[Sklaverei, 13, 15, 16, 29, 36, 91, 95, 99, 117, 121]
+#block(breakable: false, below: 0.6em)[Soziales Konstrukt, Freiheit als, 10, 116, 120]
+#block(breakable: false, below: 0.6em)[Thin Task Jobs, 87]
+#block(breakable: false, below: 0.6em)[TikTok, 24, 77, 79]
+#block(breakable: false, below: 0.6em)[Überwachungskapitalismus, 62]
+#block(breakable: false, below: 0.6em)[Unverfügbarkeit, 44]
+#block(breakable: false, below: 0.6em)[Utopie, abstrakte und konkrete, 91, 92]
+#block(breakable: false, below: 0.6em)[Verantwortungslücke, 52]
+#block(breakable: false, below: 0.6em)[Vergessenwerden, Recht auf, 90, 96]
+#block(breakable: false, below: 0.6em)[Wikipedia, 67, 118]
 ]
 ```

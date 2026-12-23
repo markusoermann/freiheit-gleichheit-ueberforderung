@@ -27,6 +27,7 @@ book:
     - chapters/kap-11.qmd
     - chapters/kap-12.qmd
     - chapters/kap-13.qmd
+    - chapters/epilog.qmd
     # END chapters
     # Manuell gepflegt, nicht von split_manuscript.py verwaltet. Beim naechsten
     # Lauf des Skripts bleibt dieser Teil unverandert, da es nur den Bereich
@@ -73,6 +74,8 @@ format:
     toc: false
     section-numbering: ""
     number-sections: false
+    filters:
+      - assets/typst/anfuehrungszeichen.lua
     template-partials:
       - assets/typst/typst-template.typ
       - assets/typst/typst-show.typ

@@ -1,7 +1,7 @@
 :::: {.content-visible when-format="html"}
 [Erstellt mit KI und kuratiert von Markus Oermann]{.curator-byline}
 
-[Public Beta · Version 0.12]{.beta-badge} &nbsp; Stand: 9. November 2026
+[Public Beta · Version 0.2]{.beta-badge} &nbsp; Stand: 23. Dezember 2026
 
 ::: {.book-epigraph}
 > It's been a long\
@@ -15,7 +15,7 @@
 ::: {.cite-box}
 **So zitierst du dieses Buch**
 
-Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 1.0, Zenodo. DOI: [10.5281/zenodo.24189042](https://doi.org/10.5281/zenodo.24189042).
+Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 0.2, Zenodo. DOI: [10.5281/zenodo.25557109](https://doi.org/10.5281/zenodo.25557109).
 :::
 ::::
 
@@ -26,12 +26,12 @@ Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 1.0, Zeno
 // Seite 2: Byline, dann Public-Beta-Zeile.
 #text(fill: rgb("#5b6670"))[Erstellt mit KI und kuratiert von Markus Oermann]
 #parbreak()
-#text(fill: rgb("#5b6670"))[Public Beta · Version 0.12 · Stand: 9. November 2026]
+#text(fill: rgb("#5b6670"))[Public Beta · Version 0.2 · Stand: 23. Dezember 2026]
 #parbreak()
 #v(0.6em)
 #text(size: 0.85em, fill: rgb("#5b6670"))[© 2026 Markus Oermann. Alle Rechte vorbehalten, frei zugänglich zum Lesen und Verlinken.]
 #parbreak()
-#text(size: 0.85em, fill: rgb("#5b6670"))[DOI: 10.5281/zenodo.24189042 · https://doi.org/10.5281/zenodo.24189042]
+#text(size: 0.85em, fill: rgb("#5b6670"))[DOI: 10.5281/zenodo.25557109 · https://doi.org/10.5281/zenodo.25557109]
 #pagebreak()
 // Seite 3: das Sam-Cooke-Motto allein.
 #v(1fr)

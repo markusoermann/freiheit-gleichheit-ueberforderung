@@ -11,10 +11,7 @@ import re
 import pathlib
 
 PROJ = pathlib.Path(__file__).resolve().parent.parent
-MANUSCRIPT = pathlib.Path(
-    "/Users/markus/Library/Mobile Documents/com~apple~CloudDocs/"
-    "THWS/Projekte/Buch/manuskript-final.md"
-)
+MANUSCRIPT = PROJ.parent / "manuskript-final.md"
 CHAPTERS = PROJ / "chapters"
 RELEASED = PROJ / "build" / "released.txt"
 QUARTO = PROJ / "_quarto.yml"
@@ -29,7 +26,7 @@ TITLE_OVERRIDES = {
 # Publikations-Scaffolding bleibt und der Hinweis jede Welle automatisch ueberlebt.
 VORWORT_BETA_NOTE = """::: {.content-visible when-format="html"}
 ::: {.callout-note appearance="simple" title="Mitlesen und verbessern"}
-Diese Ausgabe erscheint als öffentliche Beta, Kapitel für Kapitel. Das heißt auch, dass sie noch nicht fertig ist und besser wird, wenn Sie mitlesen. Wenn Ihnen ein Fehler auffällt oder eine Quelle nicht trägt, können Sie das direkt vorschlagen. Das vollständige Manuskript liegt offen auf GitHub. Dort lässt sich jede Beobachtung als Hinweis festhalten (ein „Issue“) oder als konkrete Textänderung einreichen (ein „Pull Request“). Wer mit diesen Werkzeugen nicht vertraut ist, schreibt einfach eine kurze Notiz auf der Issue-Seite; Vorkenntnisse sind nicht nötig.
+Diese Ausgabe erscheint als öffentliche Beta. Das heißt auch, dass sie noch nicht fertig ist und besser wird, wenn Sie mitlesen. Wenn Ihnen ein Fehler auffällt oder eine Quelle nicht trägt, können Sie das direkt vorschlagen. Das vollständige Manuskript liegt offen auf GitHub. Dort lässt sich jede Beobachtung als Hinweis festhalten (ein „Issue“) oder als konkrete Textänderung einreichen (ein „Pull Request“). Wer mit diesen Werkzeugen nicht vertraut ist, schreibt einfach eine kurze Notiz auf der Issue-Seite; Vorkenntnisse sind nicht nötig.
 
 [Zum Repository auf GitHub](https://github.com/markusoermann/freiheit-gleichheit-ueberforderung)
 :::
@@ -88,6 +85,8 @@ def key_order(heading, titel):
         return ("vorwort", 0)
     if re.match(r"Einleitung", h, re.I):
         return ("einleitung", 1)
+    if re.match(r"Epilog", h, re.I):
+        return ("epilog", 50)
     m = re.search(r"Kapitel\s+(\d+)", h)
     if m:
         n = int(m.group(1))
@@ -107,7 +106,8 @@ def clean_body(body, title):
     if body and body[0].startswith("# "):
         body[0] = f"# {title} {{.unnumbered}}"
     out = [l for l in body if not re.match(r"##\s+Anmerkungen\s*$", l)]
-    return "\n".join(out).strip() + "\n"
+    # Trennlinie hinter dem letzten Kapitel gehoert zum Manuskript, nicht ins Buch.
+    return re.sub(r"\n-{3,}\s*$", "", "\n".join(out).strip()).strip() + "\n"
 
 
 def main():
