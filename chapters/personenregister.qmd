@@ -3,25 +3,25 @@
 ::: {.content-hidden when-format="epub"}
 ::: {.content-visible when-format="html"}
 ::: {.register-columns}
-Alexy, Robert, [97](kap-10.html)
+Alexy, Robert, [98](kap-10.html)
 
-Anders, Günther, [104](kap-11.html)
+Anders, Günther, [105](kap-11.html)
 
 Bateson, Gregory, [48](kap-05.html)
 
-Bauman, Zygmunt, [21](kap-02.html), [22](kap-02.html), [23](kap-02.html), [100](kap-11.html)
+Bauman, Zygmunt, [21](kap-02.html), [22](kap-02.html), [23](kap-02.html), [101](kap-11.html)
 
 Benkler, Yochai, [67](kap-07.html)
 
 Berlin, Isaiah, [10](kap-01.html), [11](kap-01.html), [12](kap-01.html), [23](kap-02.html), [71](kap-07.html)
 
-Bloch, Ernst, [91](kap-10.html), [92](kap-10.html), [97](kap-10.html), [104](kap-11.html)
+Bloch, Ernst, [92](kap-10.html), [93](kap-10.html), [98](kap-10.html), [105](kap-11.html)
 
 Burke, Tarana, [32](kap-03.html), [34](kap-03.html)
 
 Castells, Manuel, [75](kap-08.html)
 
-Costeja González, Mario, [90](kap-10.html), [96](kap-10.html)
+Costeja González, Mario, [91](kap-10.html), [97](kap-10.html)
 
 Couldry, Nick, [75](kap-08.html)
 
@@ -37,23 +37,23 @@ Fraser, Nancy, [32](kap-03.html), [33](kap-03.html), [34](kap-03.html), [69](kap
 
 Fricker, Miranda, [80](kap-08.html)
 
-Fromm, Erich, [10](kap-01.html), [23](kap-02.html), [24](kap-02.html), [25](kap-02.html), [56](kap-05.html), [99](kap-11.html), [100](kap-11.html)
+Fromm, Erich, [10](kap-01.html), [23](kap-02.html), [24](kap-02.html), [25](kap-02.html), [56](kap-05.html), [100](kap-11.html), [101](kap-11.html)
 
-Habermas, Jürgen, [68](kap-07.html), [69](kap-07.html), [94](kap-10.html), [100](kap-11.html)
+Habermas, Jürgen, [68](kap-07.html), [69](kap-07.html), [95](kap-10.html), [101](kap-11.html)
 
 Han, Byung-Chul, [83](kap-09.html), [84](kap-09.html), [87](kap-09.html)
 
 Hobbes, Thomas, [8](kap-01.html)
 
-Honneth, Axel, [30](kap-03.html), [31](kap-03.html), [32](kap-03.html), [100](kap-11.html), [101](kap-11.html)
+Honneth, Axel, [30](kap-03.html), [31](kap-03.html), [32](kap-03.html), [101](kap-11.html), [102](kap-11.html)
 
 Iyengar, Sheena, [19](kap-02.html)
 
-Jefferson, Thomas, [117](kap-13.html)
+Jefferson, Thomas, [118](kap-13.html)
 
-Jonas, Hans, [104](kap-11.html)
+Jonas, Hans, [105](kap-11.html)
 
-Kant, Immanuel, [9](kap-01.html), [14](kap-01.html), [92](kap-10.html), [93](kap-10.html), [97](kap-10.html), [100](kap-11.html), [103](kap-11.html), [118](kap-13.html)
+Kant, Immanuel, [9](kap-01.html), [14](kap-01.html), [93](kap-10.html), [94](kap-10.html), [98](kap-10.html), [101](kap-11.html), [104](kap-11.html), [119](kap-13.html)
 
 Karl X., [15](kap-01.html)
 
@@ -73,7 +73,7 @@ Marx, Karl, [49](kap-05.html)
 
 Matthias, Andreas, [52](kap-05.html)
 
-Mayer-Schönberger, Viktor, [96](kap-10.html)
+Mayer-Schönberger, Viktor, [97](kap-10.html)
 
 Mejias, Ulises A., [75](kap-08.html)
 
@@ -81,7 +81,7 @@ Mill, John Stuart, [12](kap-01.html), [13](kap-01.html)
 
 Montesquieu, [65](kap-06.html)
 
-Morus, Thomas, [91](kap-10.html)
+Morus, Thomas, [92](kap-10.html)
 
 Mouffe, Chantal, [69](kap-07.html)
 
@@ -95,17 +95,17 @@ Nissenbaum, Helen, [69](kap-07.html)
 
 Noelle-Neumann, Elisabeth, [72](kap-07.html)
 
-Nussbaum, Martha, [102](kap-11.html)
+Nussbaum, Martha, [103](kap-11.html)
 
 Ortiz-Freuler, Juan, [75](kap-08.html)
 
 Pariser, Eli, [71](kap-07.html)
 
-Pettit, Philip, [100](kap-11.html)
+Pettit, Philip, [101](kap-11.html)
 
 Piccardi, Tiziano, [72](kap-07.html)
 
-Rawls, John, [93](kap-10.html), [98](kap-10.html), [111](kap-12.html)
+Rawls, John, [94](kap-10.html), [99](kap-10.html), [112](kap-12.html)
 
 Robespierre, Maximilien de, [9](kap-01.html), [13](kap-01.html)
 
@@ -113,7 +113,7 @@ Rosa, Hartmut, [25](kap-02.html), [26](kap-02.html), [40](kap-04.html), [41](kap
 
 Rousseau, Jean-Jacques, [8](kap-01.html), [9](kap-01.html), [12](kap-01.html), [13](kap-01.html)
 
-Sandel, Michael, [94](kap-10.html)
+Sandel, Michael, [95](kap-10.html)
 
 Schmidt, Jan, [70](kap-07.html)
 
@@ -121,7 +121,7 @@ Schulz, Wolfgang, [77](kap-08.html), [78](kap-08.html)
 
 Schwartz, Barry, [18](kap-02.html), [19](kap-02.html), [20](kap-02.html)
 
-Sen, Amartya, [102](kap-11.html), [103](kap-11.html)
+Sen, Amartya, [103](kap-11.html), [104](kap-11.html)
 
 Shirky, Clay, [67](kap-07.html)
 
@@ -131,7 +131,7 @@ Tawney, R. H., [11](kap-01.html)
 
 Taylor, Charles, [33](kap-03.html)
 
-Thatcher, Margaret, [90](kap-10.html)
+Thatcher, Margaret, [91](kap-10.html)
 
 Virilio, Paul, [25](kap-02.html)
 
@@ -154,25 +154,25 @@ Zuboff, Shoshana, [62](kap-06.html), [63](kap-06.html), [70](kap-07.html)
 
 ::: {.content-visible when-format="epub"}
 ::: {.register-columns}
-Alexy, Robert, 97
+Alexy, Robert, 98
 
-Anders, Günther, 104
+Anders, Günther, 105
 
 Bateson, Gregory, 48
 
-Bauman, Zygmunt, 21, 22, 23, 100
+Bauman, Zygmunt, 21, 22, 23, 101
 
 Benkler, Yochai, 67
 
 Berlin, Isaiah, 10, 11, 12, 23, 71
 
-Bloch, Ernst, 91, 92, 97, 104
+Bloch, Ernst, 92, 93, 98, 105
 
 Burke, Tarana, 32, 34
 
 Castells, Manuel, 75
 
-Costeja González, Mario, 90, 96
+Costeja González, Mario, 91, 97
 
 Couldry, Nick, 75
 
@@ -188,23 +188,23 @@ Fraser, Nancy, 32, 33, 34, 69
 
 Fricker, Miranda, 80
 
-Fromm, Erich, 10, 23, 24, 25, 56, 99, 100
+Fromm, Erich, 10, 23, 24, 25, 56, 100, 101
 
-Habermas, Jürgen, 68, 69, 94, 100
+Habermas, Jürgen, 68, 69, 95, 101
 
 Han, Byung-Chul, 83, 84, 87
 
 Hobbes, Thomas, 8
 
-Honneth, Axel, 30, 31, 32, 100, 101
+Honneth, Axel, 30, 31, 32, 101, 102
 
 Iyengar, Sheena, 19
 
-Jefferson, Thomas, 117
+Jefferson, Thomas, 118
 
-Jonas, Hans, 104
+Jonas, Hans, 105
 
-Kant, Immanuel, 9, 14, 92, 93, 97, 100, 103, 118
+Kant, Immanuel, 9, 14, 93, 94, 98, 101, 104, 119
 
 Karl X., 15
 
@@ -224,7 +224,7 @@ Marx, Karl, 49
 
 Matthias, Andreas, 52
 
-Mayer-Schönberger, Viktor, 96
+Mayer-Schönberger, Viktor, 97
 
 Mejias, Ulises A., 75
 
@@ -232,7 +232,7 @@ Mill, John Stuart, 12, 13
 
 Montesquieu, 65
 
-Morus, Thomas, 91
+Morus, Thomas, 92
 
 Mouffe, Chantal, 69
 
@@ -246,17 +246,17 @@ Nissenbaum, Helen, 69
 
 Noelle-Neumann, Elisabeth, 72
 
-Nussbaum, Martha, 102
+Nussbaum, Martha, 103
 
 Ortiz-Freuler, Juan, 75
 
 Pariser, Eli, 71
 
-Pettit, Philip, 100
+Pettit, Philip, 101
 
 Piccardi, Tiziano, 72
 
-Rawls, John, 93, 98, 111
+Rawls, John, 94, 99, 112
 
 Robespierre, Maximilien de, 9, 13
 
@@ -264,7 +264,7 @@ Rosa, Hartmut, 25, 26, 40, 41, 44, 61, 85
 
 Rousseau, Jean-Jacques, 8, 9, 12, 13
 
-Sandel, Michael, 94
+Sandel, Michael, 95
 
 Schmidt, Jan, 70
 
@@ -272,7 +272,7 @@ Schulz, Wolfgang, 77, 78
 
 Schwartz, Barry, 18, 19, 20
 
-Sen, Amartya, 102, 103
+Sen, Amartya, 103, 104
 
 Shirky, Clay, 67
 
@@ -282,7 +282,7 @@ Tawney, R. H., 11
 
 Taylor, Charles, 33
 
-Thatcher, Margaret, 90
+Thatcher, Margaret, 91
 
 Virilio, Paul, 25
 
@@ -305,16 +305,16 @@ Zuboff, Shoshana, 62, 63, 70
 ```{=typst}
 #columns(2, gutter: 1.8em)[
 #set par(justify: false, leading: 0.65em)
-#block(breakable: false, below: 0.6em)[Alexy, Robert, 97]
-#block(breakable: false, below: 0.6em)[Anders, Günther, 104]
+#block(breakable: false, below: 0.6em)[Alexy, Robert, 98]
+#block(breakable: false, below: 0.6em)[Anders, Günther, 105]
 #block(breakable: false, below: 0.6em)[Bateson, Gregory, 48]
-#block(breakable: false, below: 0.6em)[Bauman, Zygmunt, 21, 22, 23, 100]
+#block(breakable: false, below: 0.6em)[Bauman, Zygmunt, 21, 22, 23, 101]
 #block(breakable: false, below: 0.6em)[Benkler, Yochai, 67]
 #block(breakable: false, below: 0.6em)[Berlin, Isaiah, 10, 11, 12, 23, 71]
-#block(breakable: false, below: 0.6em)[Bloch, Ernst, 91, 92, 97, 104]
+#block(breakable: false, below: 0.6em)[Bloch, Ernst, 92, 93, 98, 105]
 #block(breakable: false, below: 0.6em)[Burke, Tarana, 32, 34]
 #block(breakable: false, below: 0.6em)[Castells, Manuel, 75]
-#block(breakable: false, below: 0.6em)[Costeja González, Mario, 90, 96]
+#block(breakable: false, below: 0.6em)[Costeja González, Mario, 91, 97]
 #block(breakable: false, below: 0.6em)[Couldry, Nick, 75]
 #block(breakable: false, below: 0.6em)[Dignum, Virginia, 87]
 #block(breakable: false, below: 0.6em)[Doctorow, Cory, 85]
@@ -322,15 +322,15 @@ Zuboff, Shoshana, 62, 63, 70
 #block(breakable: false, below: 0.6em)[Foucault, Michel, 40, 83]
 #block(breakable: false, below: 0.6em)[Fraser, Nancy, 32, 33, 34, 69]
 #block(breakable: false, below: 0.6em)[Fricker, Miranda, 80]
-#block(breakable: false, below: 0.6em)[Fromm, Erich, 10, 23, 24, 25, 56, 99, 100]
-#block(breakable: false, below: 0.6em)[Habermas, Jürgen, 68, 69, 94, 100]
+#block(breakable: false, below: 0.6em)[Fromm, Erich, 10, 23, 24, 25, 56, 100, 101]
+#block(breakable: false, below: 0.6em)[Habermas, Jürgen, 68, 69, 95, 101]
 #block(breakable: false, below: 0.6em)[Han, Byung-Chul, 83, 84, 87]
 #block(breakable: false, below: 0.6em)[Hobbes, Thomas, 8]
-#block(breakable: false, below: 0.6em)[Honneth, Axel, 30, 31, 32, 100, 101]
+#block(breakable: false, below: 0.6em)[Honneth, Axel, 30, 31, 32, 101, 102]
 #block(breakable: false, below: 0.6em)[Iyengar, Sheena, 19]
-#block(breakable: false, below: 0.6em)[Jefferson, Thomas, 117]
-#block(breakable: false, below: 0.6em)[Jonas, Hans, 104]
-#block(breakable: false, below: 0.6em)[Kant, Immanuel, 9, 14, 92, 93, 97, 100, 103, 118]
+#block(breakable: false, below: 0.6em)[Jefferson, Thomas, 118]
+#block(breakable: false, below: 0.6em)[Jonas, Hans, 105]
+#block(breakable: false, below: 0.6em)[Kant, Immanuel, 9, 14, 93, 94, 98, 101, 104, 119]
 #block(breakable: false, below: 0.6em)[Karl X., 15]
 #block(breakable: false, below: 0.6em)[Kettemann, Matthias, 77, 78]
 #block(breakable: false, below: 0.6em)[Kierkegaard, Søren, 20]
@@ -340,36 +340,36 @@ Zuboff, Shoshana, 62, 63, 70
 #block(breakable: false, below: 0.6em)[Luhmann, Niklas, 49]
 #block(breakable: false, below: 0.6em)[Marx, Karl, 49]
 #block(breakable: false, below: 0.6em)[Matthias, Andreas, 52]
-#block(breakable: false, below: 0.6em)[Mayer-Schönberger, Viktor, 96]
+#block(breakable: false, below: 0.6em)[Mayer-Schönberger, Viktor, 97]
 #block(breakable: false, below: 0.6em)[Mejias, Ulises A., 75]
 #block(breakable: false, below: 0.6em)[Mill, John Stuart, 12, 13]
 #block(breakable: false, below: 0.6em)[Montesquieu, 65]
-#block(breakable: false, below: 0.6em)[Morus, Thomas, 91]
+#block(breakable: false, below: 0.6em)[Morus, Thomas, 92]
 #block(breakable: false, below: 0.6em)[Mouffe, Chantal, 69]
 #block(breakable: false, below: 0.6em)[Mühlhoff, Rainer, 43, 51, 85, 86]
 #block(breakable: false, below: 0.6em)[Musk, Elon, 76]
 #block(breakable: false, below: 0.6em)[Napoleon, 15]
 #block(breakable: false, below: 0.6em)[Nissenbaum, Helen, 69]
 #block(breakable: false, below: 0.6em)[Noelle-Neumann, Elisabeth, 72]
-#block(breakable: false, below: 0.6em)[Nussbaum, Martha, 102]
+#block(breakable: false, below: 0.6em)[Nussbaum, Martha, 103]
 #block(breakable: false, below: 0.6em)[Ortiz-Freuler, Juan, 75]
 #block(breakable: false, below: 0.6em)[Pariser, Eli, 71]
-#block(breakable: false, below: 0.6em)[Pettit, Philip, 100]
+#block(breakable: false, below: 0.6em)[Pettit, Philip, 101]
 #block(breakable: false, below: 0.6em)[Piccardi, Tiziano, 72]
-#block(breakable: false, below: 0.6em)[Rawls, John, 93, 98, 111]
+#block(breakable: false, below: 0.6em)[Rawls, John, 94, 99, 112]
 #block(breakable: false, below: 0.6em)[Robespierre, Maximilien de, 9, 13]
 #block(breakable: false, below: 0.6em)[Rosa, Hartmut, 25, 26, 40, 41, 44, 61, 85]
 #block(breakable: false, below: 0.6em)[Rousseau, Jean-Jacques, 8, 9, 12, 13]
-#block(breakable: false, below: 0.6em)[Sandel, Michael, 94]
+#block(breakable: false, below: 0.6em)[Sandel, Michael, 95]
 #block(breakable: false, below: 0.6em)[Schmidt, Jan, 70]
 #block(breakable: false, below: 0.6em)[Schulz, Wolfgang, 77, 78]
 #block(breakable: false, below: 0.6em)[Schwartz, Barry, 18, 19, 20]
-#block(breakable: false, below: 0.6em)[Sen, Amartya, 102, 103]
+#block(breakable: false, below: 0.6em)[Sen, Amartya, 103, 104]
 #block(breakable: false, below: 0.6em)[Shirky, Clay, 67]
 #block(breakable: false, below: 0.6em)[Simon, Herbert, 20]
 #block(breakable: false, below: 0.6em)[Tawney, R. H., 11]
 #block(breakable: false, below: 0.6em)[Taylor, Charles, 33]
-#block(breakable: false, below: 0.6em)[Thatcher, Margaret, 90]
+#block(breakable: false, below: 0.6em)[Thatcher, Margaret, 91]
 #block(breakable: false, below: 0.6em)[Virilio, Paul, 25]
 #block(breakable: false, below: 0.6em)[Weinstein, Harvey, 32]
 #block(breakable: false, below: 0.6em)[Weizenbaum, Joseph, 88]
