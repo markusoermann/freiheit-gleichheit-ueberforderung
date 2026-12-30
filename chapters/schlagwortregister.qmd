@@ -129,7 +129,7 @@ Regulative Ideen (Kant), [94](kap-10.html), [95](kap-10.html), [99](kap-10.html)
 
 Resonanz, [26](kap-02.html), [44](kap-04.html), [46](kap-04.html), [115](kap-12.html)
 
-Reverse Centaur, [86](kap-09.html)
+Reverse Centaur, [86](kap-09.html), [87](kap-09.html)
 
 Robinson-Mythos, [101](kap-11.html), [106](kap-11.html), [108](kap-11.html)
 
@@ -294,7 +294,7 @@ Regulative Ideen (Kant), 94, 95, 99
 
 Resonanz, 26, 44, 46, 115
 
-Reverse Centaur, 86
+Reverse Centaur, 86, 87
 
 Robinson-Mythos, 101, 106, 108
 
@@ -396,7 +396,7 @@ Wikipedia, 68, 120
 #block(breakable: false, below: 0.6em)[Rebound-Effekt, 41]
 #block(breakable: false, below: 0.6em)[Regulative Ideen (Kant), 94, 95, 99]
 #block(breakable: false, below: 0.6em)[Resonanz, 26, 44, 46, 115]
-#block(breakable: false, below: 0.6em)[Reverse Centaur, 86]
+#block(breakable: false, below: 0.6em)[Reverse Centaur, 86, 87]
 #block(breakable: false, below: 0.6em)[Robinson-Mythos, 101, 106, 108]
 #block(breakable: false, below: 0.6em)[Schadenprinzip, 12, 13]
 #block(breakable: false, below: 0.6em)[Schleier des Nichtwissens, 95, 96, 100]

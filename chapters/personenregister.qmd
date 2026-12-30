@@ -79,7 +79,7 @@ Mejias, Ulises A., [76](kap-08.html)
 
 Mill, John Stuart, [12](kap-01.html), [13](kap-01.html)
 
-Montesquieu, [65](kap-06.html)
+Montesquieu, [66](kap-06.html)
 
 Morus, Thomas, [93](kap-10.html)
 
@@ -230,7 +230,7 @@ Mejias, Ulises A., 76
 
 Mill, John Stuart, 12, 13
 
-Montesquieu, 65
+Montesquieu, 66
 
 Morus, Thomas, 93
 
@@ -343,7 +343,7 @@ Zuboff, Shoshana, 62, 63, 71
 #block(breakable: false, below: 0.6em)[Mayer-Schönberger, Viktor, 98]
 #block(breakable: false, below: 0.6em)[Mejias, Ulises A., 76]
 #block(breakable: false, below: 0.6em)[Mill, John Stuart, 12, 13]
-#block(breakable: false, below: 0.6em)[Montesquieu, 65]
+#block(breakable: false, below: 0.6em)[Montesquieu, 66]
 #block(breakable: false, below: 0.6em)[Morus, Thomas, 93]
 #block(breakable: false, below: 0.6em)[Mouffe, Chantal, 70]
 #block(breakable: false, below: 0.6em)[Mühlhoff, Rainer, 43, 51, 86, 87]
