@@ -87,7 +87,7 @@ Klimapolitik und CO₂-Preis, [112](kap-12.html), [113](kap-12.html), [115](kap-
 
 Kolonialismus und Freiheitsgeschichte, [13](kap-01.html), [14](kap-01.html), [15](kap-01.html), [16](kap-01.html), [76](kap-08.html), [92](kap-10.html), [119](kap-13.html), [124](epilog.html)
 
-Konstellatives Verrichten und situatives Handeln, [26](kap-02.html), [41](kap-04.html), [42](kap-04.html)
+Konstellatives Vollziehen und situatives Handeln, [26](kap-02.html), [41](kap-04.html), [42](kap-04.html)
 
 Kontextuelle Integrität, [70](kap-07.html), [71](kap-07.html)
 
@@ -252,7 +252,7 @@ Klimapolitik und CO₂-Preis, 112, 113, 115, 117
 
 Kolonialismus und Freiheitsgeschichte, 13, 14, 15, 16, 76, 92, 119, 124
 
-Konstellatives Verrichten und situatives Handeln, 26, 41, 42
+Konstellatives Vollziehen und situatives Handeln, 26, 41, 42
 
 Kontextuelle Integrität, 70, 71
 
@@ -375,7 +375,7 @@ Wikipedia, 68, 120
 #block(breakable: false, below: 0.6em)[KI-Verordnung (AI Act), 53, 64, 80, 111, 117]
 #block(breakable: false, below: 0.6em)[Klimapolitik und CO₂-Preis, 112, 113, 115, 117]
 #block(breakable: false, below: 0.6em)[Kolonialismus und Freiheitsgeschichte, 13, 14, 15, 16, 76, 92, 119, 124]
-#block(breakable: false, below: 0.6em)[Konstellatives Verrichten und situatives Handeln, 26, 41, 42]
+#block(breakable: false, below: 0.6em)[Konstellatives Vollziehen und situatives Handeln, 26, 41, 42]
 #block(breakable: false, below: 0.6em)[Kontextuelle Integrität, 70, 71]
 #block(breakable: false, below: 0.6em)[Kybernetik, 48, 49]
 #block(breakable: false, below: 0.6em)[Leistungsgesellschaft, 84, 85, 88]

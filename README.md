@@ -1,10 +1,10 @@
 # Freiheit, Gleichheit, Überforderung
 
-**Öffentliche Beta-Ausgabe, Version 0.2** (23. Dezember 2026), kuratiert von Prof. Dr. Markus Oermann.
+**Öffentliche Beta-Ausgabe, Version 0.21** (30. Dezember 2026), kuratiert von Prof. Dr. Markus Oermann.
 
 **[→ Jetzt online lesen](https://markusoermann.github.io/freiheit-gleichheit-ueberforderung/)**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557109.svg)](https://doi.org/10.5281/zenodo.25557109)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24189041.svg)](https://doi.org/10.5281/zenodo.24189041)
 
 
 ## Worum es geht
@@ -72,7 +72,7 @@ Dies ist eine Beta-Ausgabe. Hinweise, Fragen und Kritik gerne über
 
 Zitiervorschlag:
 
-> Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 0.2, Zenodo. https://doi.org/10.5281/zenodo.25557109
+> Markus Oermann (2026): *Freiheit, Gleichheit, Überforderung.* Version 0.21. DOI (alle Fassungen): https://doi.org/10.5281/zenodo.24189041
 
 Einen maschinenlesbaren Zitierhinweis enthält die Datei [`CITATION.cff`](CITATION.cff) (GitHub-Schaltfläche „Cite this repository").
 
